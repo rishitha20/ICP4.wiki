@@ -7,11 +7,21 @@
 
 ### INPUT
 
+### CODE SCREENSHOTS
+
+![](https://github.com/rishitha20/ICP4/blob/master/documentation/code1.PNG?raw=true)
+
+![](https://github.com/rishitha20/ICP4/blob/master/documentation/code2.PNG?raw=true)
 
 ### OUTPUT
 
+![](https://github.com/rishitha20/ICP4/blob/master/documentation/inp1.PNG?raw=true)
+
+![](https://github.com/rishitha20/ICP4/blob/master/documentation/inp2.PNG?raw=true)
 
 ### YOUTUBE LINK
+
+
 
 ### REFERENCES
 1. GOOGLE
